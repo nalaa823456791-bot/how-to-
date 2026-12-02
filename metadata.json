@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Workspace",
+  "description": "A dual-mode AI workspace featuring dedicated Chat and Coding assistants with deep thinking and secure server-side multi-key routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
